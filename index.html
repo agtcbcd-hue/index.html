@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>أحمد عبدالفتاح أبوطالب | سيرة ذاتية</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+  <style>
+    body {
+      background: #0f172a;
+      color:white;
+      font-family: system-ui;
+    }
+
+    .glass {
+      background: rgba(255,255,255,0.05);
+      border-radius:16px;
+      transition:0.3s;
+    }
+
+    .glass:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 15px #0ea5e9;
+    }
+
+    .glow:hover {
+      box-shadow:0 0 15px #38bdf8;
+    }
+
+    .profile-img {
+      transition:0.3s;
+    }
+
+    .profile-img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+<div id="cv">
+
+<header class="text-center py-10 glass">
+  <div class="w-40 h-40 mx-auto rounded-full border-4 border-cyan-400 overflow-hidden">
+    <img src="profile.png" class="profile-img">
+  </div>
+  <h1 class="text-3xl mt-4 font-bold">أحمد عبدالفتاح أبوطالب</h1>
+  <p class="text-cyan-400">مهندس برمجيات</p>
+</header>
+
+<section class="glass p-6 m-6">
+  <h2 class="text-xl mb-3 text-cyan-300">نبذة عني</h2>
+  <p>مهندس تقني متخصص في تطوير التطبيقات والمواقع والأنظمة، مهتم بالذكاء الاصطناعي وأمن الأنظمة.</p>
+</section>
+
+<section class="glass p-6 m-6">
+  <h2 class="text-xl mb-3 text-cyan-300">المهارات</h2>
+  <div class="grid grid-cols-2 md:grid-cols-3 gap-4 text-center">
+    <div class="glass p-3 glow"><i class="fa-brands fa-python text-yellow-400 text-2xl"></i><p>Python</p></div>
+    <div class="glass p-3 glow"><i class="fa-solid fa-code text-blue-400 text-2xl"></i><p>C#</p></div>
+    <div class="glass p-3 glow"><i class="fa-solid fa-server text-purple-400 text-2xl"></i><p>ASP.NET</p></div>
+    <div class="glass p-3 glow"><i class="fa-solid fa-database text-green-400 text-2xl"></i><p>SQL</p></div>
+    <div class="glass p-3 glow"><i class="fa-solid fa-brain text-pink-400 text-2xl"></i><p>AI</p></div>
+    <div class="glass p-3 glow"><i class="fa-brands fa-html5 text-orange-400 text-2xl"></i><p>Front-End</p></div>
+    <div class="glass p-3 glow"><i class="fa-solid fa-gears text-gray-300 text-2xl"></i><p>Back-End</p></div>
+    <div class="glass p-3 glow"><i class="fa-brands fa-java text-red-400 text-2xl"></i><p>Java</p></div>
+    <div class="glass p-3 glow"><i class="fa-solid fa-shield-halved text-cyan-400 text-2xl"></i><p>أمن الأنظمة</p></div>
+  </div>
+</section>
+
+<section class="glass p-6 m-6">
+  <h2 class="text-xl mb-3 text-cyan-300">اللغات</h2>
+  <p>العربية (اللغة الأم)</p>
+  <p>الإنجليزية (متقدم)</p>
+</section>
+
+<section class="glass p-6 m-6">
+  <h2 class="text-xl mb-3 text-cyan-300">الشهادات</h2>
+  <button onclick="openCert()" class="bg-cyan-500 px-4 py-2 rounded">عرض الشهادة</button>
+</section>
+
+<section class="glass p-6 m-6">
+  <h2 class="text-xl mb-3 text-cyan-300">المشاريع</h2>
+  <div class="grid md:grid-cols-3 gap-4">
+    <div class="glow p-3"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995" class="rounded"><p>Yemen AI</p></div>
+    <div class="glow p-3"><img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6" class="rounded"><p>Web System</p></div>
+    <div class="glow p-3"><img src="https://images.unsplash.com/photo-1551650975-87deedd944c3" class="rounded"><p>Apps</p></div>
+  </div>
+</section>
+
+<section class="glass p-6 m-6 text-center">
+  <h2 class="text-xl mb-4 text-cyan-300">تواصل معي</h2>
+  <div class="flex justify-center gap-6 text-2xl">
+    <a href="tel:773897569"><i class="fa fa-phone"></i></a>
+    <a href="https://wa.me/967773897569"><i class="fa-brands fa-whatsapp"></i></a>
+    <a href="mailto:aabwtalb339@gmail.com"><i class="fa fa-envelope"></i></a>
+    <a href="https://facebook.com"><i class="fa-brands fa-facebook"></i></a>
+    <a href="https://instagram.com/1pk_xq1"><i class="fa-brands fa-instagram"></i></a>
+    <a href="https://github.com"><i class="fa-brands fa-github"></i></a>
+    <a href="#" onclick="openMap()"><i class="fa fa-map"></i></a>
+  </div>
+</section>
+
+</div>
+
+<div class="text-center my-10">
+  <button onclick="downloadPDF()" class="bg-cyan-500 px-6 py-3 rounded-xl">تحميل CV PDF</button>
+</div>
+
+<script>
+function openCert(){
+  document.getElementById("certModal").classList.remove("hidden");
+}
+
+function closeCert(){
+  document.getElementById("certModal").classList.add("hidden");
+}
+
+function openMap(){
+  window.open("https://www.google.com/maps/search/?api=1&query=قعطبة+الضالع+اليمن");
+}
+
+function downloadPDF(){
+  html2pdf().from(document.getElementById("cv")).save();
+}
+</script>
+
+<div id="certModal" class="fixed inset-0 bg-black bg-opacity-70 hidden flex items-center justify-center">
+  <div class="bg-white text-black p-6 rounded-xl text-center">
+    <h2 class="text-xl font-bold mb-4">شهادة</h2>
+    <img src="https://images.unsplash.com/photo-1587614382346-4ec70e388b28" class="rounded mb-4">
+    <button onclick="closeCert()" class="bg-red-500 text-white px-4 py-2 rounded">إغلاق</button>
+  </div>
+</div>
+
+</body>
+</html>
